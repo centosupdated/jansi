@@ -2,7 +2,7 @@
 
 Name:             jansi
 Version:          2.3.3
-Release:          5%{?dist}
+Release:          6%{?dist}
 Summary:          Generate and interpret ANSI escape sequences in Java
 License:          ASL 2.0
 URL:              http://fusesource.github.io/jansi/
@@ -103,6 +103,9 @@ cp -p src/main/native/libjansi.so %{buildroot}%{_prefix}/lib/%{name}
 %license license.txt
 
 %changelog
+* Mon Jan 30 2023 Mikolaj Izdebski <mizdebsk@redhat.com> - 2.3.3-6
+- Rebuild to regenerate auto-requires
+
 * Thu Aug 19 2021 Marian Koncek <mkoncek@redhat.com> - 2.3.3-5
 - Install native artifact into a fixed location
 - Related: rhbz#1994935
